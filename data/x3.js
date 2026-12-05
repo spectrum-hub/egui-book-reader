@@ -382,7 +382,7 @@ d:`# in order to
 Албан хэлэнд ==in order to / so as to==: We left early in order to avoid traffic. ==in order not to== = ...-гүйн тулд.`,
 k:"Хүний зорилго → to + үйл үг. Юмны зориулалт → for + -ing. Чадвар/үгүйсгэлтэй зорилго → so that.",
 x:[["I went to the shop for buying bread.","I went to the shop to buy bread.","Хүний зорилго → to."],["I study hard for pass the exam.","I study hard to pass the exam.","to + үйл үг."],["Speak loudly so that everyone hear.","Speak loudly so that everyone can hear.","so that + can."]],
-q:["~to / I / came / to / learn / here / English|I came here to learn English ## to + үйл үг.",
+q:["~I / came / here / to / learn / English|I came here to learn English ## to + үйл үг.",
 "!She saved money for to buy a car.|She saved money to buy a car. ## to + үйл үг.",
 "I wore a coat ___ that I wouldn't be cold.|so ## so that.",
 "?What is this button ___?|to|*for|so ## Зориулалт → for."]
