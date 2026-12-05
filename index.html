@@ -17,7 +17,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0f1117);--card:light-dark(#ffffff,#181b24);--ink:light-dark(#1d2233,#eceef5);--soft:light-dark(#646b82,#a3a9bd);--line:light-dark(#e6e8f0,#2a2e3b);--ok:light-dark(#12a150,#3ddc84);--bad:light-dark(#e5484d,#ff6b70);--c:#5b5bd6}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
+html,body,#app{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
 button,input{font:inherit;color:inherit}
 a{color:inherit}
@@ -88,6 +88,7 @@ main{overflow-y:auto;height:100%}
 .goals li{padding-left:28px;position:relative;margin:5px 0;font-weight:600}
 .goals li::before{content:"";position:absolute;left:2px;top:5px;width:16px;height:16px;border-radius:5px;background:color-mix(in srgb,var(--c) 22%,transparent);border:2px solid var(--c)}
 .steps{position:sticky;top:0;z-index:2;display:flex;gap:6px;padding:12px 0;background:var(--bg);margin-top:8px;overflow-x:auto}
+.steps{scrollbar-width:none}.steps::-webkit-scrollbar{display:none}
 .steps a{flex:none;padding:8px 14px;border-radius:12px;background:var(--card);border:1.5px solid var(--line);text-decoration:none;font-weight:800;font-size:14.5px}
 .steps a:hover{border-color:var(--c)}
 .card{background:var(--card);border-radius:20px;padding:20px 22px;margin:14px 0;border:1.5px solid var(--line)}
@@ -166,6 +167,7 @@ aside{position:fixed;top:64px;bottom:0;left:0;width:min(330px,88vw);z-index:5;tr
 @media(max-width:600px){
 .logo span{display:none}
 .hero{grid-template-columns:1fr}
+.how{grid-template-columns:1fr}
 .ring{width:104px;height:104px}
 .card{padding:16px}
 .lh::after{font-size:110px}

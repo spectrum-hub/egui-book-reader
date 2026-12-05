@@ -107,7 +107,7 @@ function lesson(n){
   const fin=(j,ok,shown)=>{
     if(res[j]!==null)return;res[j]=ok;const p=qs[j],el=$("q"+j);
     el.classList.add(ok?"ok":"no");
-    const right=p.k==="mc"?p.opts[p.a]:p.a[0];
+    let right=p.k==="mc"?p.opts[p.a]:p.a[0];if(p.k==="ord")right=right.charAt(0).toUpperCase()+right.slice(1);
     $("fb"+j).innerHTML="<b>"+(ok?"Зөв!":"Буруу")+"</b>"+(ok?"":"Зөв хариу: "+inl(right)+"<br>")+(p.why?inl(p.why):"");
     el.querySelectorAll("input,button").forEach(b=>b.disabled=true);
     const dn=res.filter(r=>r!==null).length,good=res.filter(r=>r).length;
