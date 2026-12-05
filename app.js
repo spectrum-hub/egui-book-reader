@@ -16,6 +16,17 @@ try{const old=JSON.parse(localStorage.getItem("egui-done")||"null");if(old)Objec
 const save=()=>{try{localStorage.setItem("egui-v2",JSON.stringify(st))}catch(e){}};
 const nDone=()=>Object.keys(st.done).length;
 const canSay="speechSynthesis" in window;
+const bkey=t=>String(t).replace(/\(.*?\)/g,"").replace(/==/g,"").toLowerCase().replace(/[^a-z]/g,"").slice(0,60);
+const BK={};(window.BR||[]).forEach(r=>{BK[bkey(r[0])]=r});
+function bdHtml(r){
+  const parts=r[1].split(" | ").map(c=>{const i=c.indexOf(" = ");return i<0?["",c]:[c.slice(0,i),c.slice(i+3)]});
+  let h='<div class="bd"><div class="bh">Хэсэгчлэн задлах</div><ul class="chunks">'+parts.map(p=>"<li>"+(p[0]?"<b>"+inl(p[0])+"</b>":"")+"<span>"+inl(p[1])+"</span></li>").join("")+"</ul>";
+  if(r[2])h+='<div class="bh">Бүтэц</div><div class="pat sm">'+inl(r[2])+"</div>";
+  if(r[3]){const ex=r[3].split(" | ").map(c=>{const i=c.indexOf(" = ");return i<0?[c,""]:[c.slice(0,i),c.slice(i+3)]});
+    h+='<div class="bh">Өөр жишээ</div><div class="tw"><table class="bt"><thead><tr><th>Англи</th><th>Монгол</th></tr></thead><tbody>'+ex.map(e=>"<tr><td>"+inl(e[0])+"</td><td>"+inl(e[1])+"</td></tr>").join("")+"</tbody></table></div>"}
+  if(r[4])h+='<div class="tip">'+inl(r[4])+"</div>";
+  return h+"</div>";
+}
 const SAY='<svg width="16" height="16" viewBox="0 0 20 20"><path d="M3 8v4h3l4 4V4L6 8H3z" fill="currentColor"/><path d="M13 7a4 4 0 010 6M15.5 4.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
 
 function cards(b,startN){
@@ -31,7 +42,7 @@ function cards(b,startN){
     if(!li&&cur.list){cur.h+="</ul>";cur.list=false}
     if(ln.startsWith("* "))cur.h+='<div class="pat">'+inl(ln.slice(2))+"</div>";
     else if(ln.startsWith("! "))cur.h+='<div class="tip">'+inl(ln.slice(2))+"</div>";
-    else if(ln.startsWith("> ")){const p=ln.slice(2).split(/\s+\|\s*/);cur.h+='<div class="eg">'+(canSay?'<button class="say" type="button" aria-label="Сонсох" data-say="'+esc(p[0].replace(/\(.*?\)/g,""))+'">'+SAY+"</button>":"")+'<div><div class="en">'+inl(p[0])+"</div>"+(p[1]?'<div class="tr">'+inl(p[1])+"</div>":"")+"</div></div>"}
+    else if(ln.startsWith("> ")){const p=ln.slice(2).split(/\s+\|\s*/);const br=BK[bkey(p[0])];cur.h+='<div class="egw'+(br?" has":"")+'"><div class="eg">'+(canSay?'<button class="say" type="button" aria-label="Сонсох" data-say="'+esc(p[0].replace(/\(.*?\)/g,""))+'">'+SAY+"</button>":"")+'<div><div class="en">'+inl(p[0])+"</div>"+(p[1]?'<div class="tr">'+inl(p[1])+"</div>":"")+"</div>"+(br?'<button class="bk" type="button" aria-expanded="false">Задлах</button>':"")+"</div>"+(br?bdHtml(br):"")+"</div>"}
     else if(li){if(!cur.list){cur.h+="<ul>";cur.list=true}cur.h+="<li>"+inl(ln.slice(2))+"</li>"}
     else cur.h+="<p>"+inl(ln)+"</p>";
   }
@@ -92,7 +103,7 @@ function lesson(n){
   const mins=Math.max(8,Math.round((u.b.length+(x.d||"").length)/260+qs.length*0.7));
   let h='<div class="col"><header class="lh" data-n="'+n+'"><div class="crumb"><a href="#home">Нүүр</a> · '+esc(s[1])+" · "+n+'-р хичээл</div><h1>'+esc(u.t)+'</h1><p class="mn">'+esc(u.m)+'</p><div class="tags"><span>≈ '+mins+" мин</span><span>"+qs.length+" дасгал</span>"+(st.done[n]?"<span>✓ Дууссан</span>":"")+"</div></header>";
   if(x.g)h+='<div class="goals"><h4>Энэ хичээлээр та</h4><ul>'+x.g.map(g=>"<li>"+inl(g)+"</li>").join("")+"</ul></div>";
-  h+='<nav class="steps"><a href="#" data-to="learn">Тайлбар</a>'+(x.x?'<a href="#" data-to="mist">Түгээмэл алдаа</a>':"")+'<a href="#" data-to="prac">Дасгал</a><a href="#" id="trt">Орчуулгыг нуух</a></nav><div id="learn"></div>';
+  h+='<nav class="steps"><a href="#" data-to="learn">Тайлбар</a>'+(x.x?'<a href="#" data-to="mist">Түгээмэл алдаа</a>':"")+'<a href="#" data-to="prac">Дасгал</a><a href="#" id="bkall">Бүгдийг задлах</a><a href="#" id="trt">Орчуулгыг нуух</a></nav><div id="learn"></div>';
   let k=0;
   if(x.tb){k=1;h+='<section class="card"><h3><em>1</em>Хэлбэрийн хүснэгт</h3><div class="tw"><table><thead><tr>'+x.tb[0].map(c=>"<th>"+inl(c)+"</th>").join("")+"</tr></thead><tbody>"+x.tb.slice(1).map(r=>"<tr>"+r.map(c=>"<td>"+inl(c)+"</td>").join("")+"</tr>").join("")+"</tbody></table></div></section>"}
   const a=cards(u.b,k);h+=a.html;
@@ -125,6 +136,8 @@ function lesson(n){
     const t=e.target.closest("button,a");if(!t)return;
     if(t.dataset.say){try{speechSynthesis.cancel();const m=new SpeechSynthesisUtterance(t.dataset.say);m.lang="en-US";m.rate=.92;speechSynthesis.speak(m)}catch(er){}return}
     if(t.dataset.to){e.preventDefault();const el=$(t.dataset.to);if(el)el.scrollIntoView({behavior:"smooth"});return}
+    if(t.classList.contains("bk")){const w=t.closest(".egw"),on=w.classList.toggle("open");t.textContent=on?"Хураах":"Задлах";t.setAttribute("aria-expanded",on);return}
+    if(t.id==="bkall"){e.preventDefault();const ws=[...document.querySelectorAll(".egw.has")],on=!ws.every(w=>w.classList.contains("open"));ws.forEach(w=>{w.classList.toggle("open",on);const b=w.querySelector(".bk");b.textContent=on?"Хураах":"Задлах";b.setAttribute("aria-expanded",on)});t.textContent=on?"Бүгдийг хураах":"Бүгдийг задлах";return}
     if(t.id==="trt"){e.preventDefault();const on=$("main").classList.toggle("hidetr");t.textContent=on?"Орчуулгыг харуулах":"Орчуулгыг нуух";return}
     if(t.id==="again"){lesson(n);return}
     const q=t.closest(".q");if(!q)return;const j=+q.id.slice(1),p=qs[j];
