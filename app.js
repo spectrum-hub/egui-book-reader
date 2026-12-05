@@ -23,7 +23,7 @@ function body(b){
     if(ln.startsWith("# "))h+="<h3>"+inl(ln.slice(2))+"</h3>";
     else if(ln.startsWith("* "))h+='<div class="pat">'+inl(ln.slice(2))+"</div>";
     else if(ln.startsWith("! "))h+='<div class="tip">'+inl(ln.slice(2))+"</div>";
-    else if(ln.startsWith("> ")){const [en,tr]=ln.slice(2).split(" | ");h+='<div class="eg"><div class="en">'+inl(en)+"</div>"+(tr?'<div class="tr">'+inl(tr)+"</div>":"")+"</div>"}
+    else if(ln.startsWith("> ")){const [en,tr]=ln.slice(2).split(/\s+\|\s*/);h+='<div class="eg"><div class="en">'+inl(en)+"</div>"+(tr?'<div class="tr">'+inl(tr)+"</div>":"")+"</div>"}
     else if(isLi){if(!list){h+="<ul>";list=true}h+="<li>"+inl(ln.slice(2))+"</li>"}
     else h+="<p>"+inl(ln)+"</p>";
   }
@@ -40,6 +40,7 @@ function qHtml(q,i){
   const p=parseQ(q);
   if(p.mc){return '<div class="q" data-i="'+i+'"><b>'+(i+1)+'.</b><div>'+inl(p.s).replace(/___/g,"_____")+'<div class="opts">'+p.opts.map((o,j)=>'<button type="button" data-j="'+j+'">'+inl(o)+"</button>").join("")+'</div><div class="ans">Зөв хариу: '+inl(p.opts[p.a])+"</div></div></div>"}
   const parts=inl(p.s).split("___");
+  if(parts.length>2)return '<div class="q" data-i="'+i+'"><b>'+(i+1)+'.</b><div>'+parts.join("_____")+'<br><input id="a'+i+'" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Хариулт '+(i+1)+'"><div class="ans">Зөв хариу: '+esc(p.a.join(" / "))+"</div></div></div>";
   return '<div class="q" data-i="'+i+'"><b>'+(i+1)+'.</b><div>'+parts[0]+(parts.length>1?'<input id="a'+i+'" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Хариулт '+(i+1)+'">'+parts.slice(1).join("___"):'<br><input id="a'+i+'" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Хариулт">')+'<div class="ans">Зөв хариу: '+esc(p.a.join(" / "))+"</div></div></div>";
 }
 function nav(filter){
