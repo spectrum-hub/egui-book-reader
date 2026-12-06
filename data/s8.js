@@ -1,1 +1,54 @@
-// story chapters
+S(137,{t:"Chapter 137. Getting On",m:"137-р бүлэг. Мордох",
+i:"Хэлцийн үйл үг (phrasal verbs): үйл үг + on/off/up/down/away/back.",
+p:[["The next day they ==set off== for the city. Grandfather ==got on== his horse; the others ==got into== the cars.","Маргааш нь тэд хот руу хөдлөв. Өвөө мориндоо мордож, бусад нь машинд суув."],
+["Tom's sisters didn't want to ==go away==. “We'll ==come back==,” they promised. “We'll never ==give up== on this place.”","Томын эгч нар явахыг хүсээгүй. «Бид эргэж ирнэ. Энэ газраа хэзээ ч орхихгүй» гэж тэд амлав."],
+["Halfway home, Grandfather's horse ==stopped==. He ==got off==, ==sat down== on a rock, and ==looked around==. “Just one more look,” he said.","Замын хагаст өвөөгийн морь зогсов. Тэр мориноосоо бууж, нэг чулуун дээр суугаад эргэн тойрноо харав. «Ганцхан дахиад нэг харъя» гэж тэр хэлэв."]],
+a:"**Phrasal verb** = үйл үг + жижиг үг (on, off, up, down, away, back). Заримынх нь утга тодорхой: *get on / get off* (мордох/буух), *sit down*, *come back*, *go away*, *look around*. Заримынх нь утга шинэ: *set off* = аялалд гарах, *give up* = бууж өгөх, орхих. Тиймээс хэсэг бүрийн утгаас таамаглах биш, бүтэн хэллэгээр нь сурах хэрэгтэй."});
+S(138,{t:"Chapter 138. Come In",m:"138-р бүлэг. Ороорой",
+i:"in / out хэлцийн үйл үг: come in, check in/out, move in, find out, get out.",
+p:[["Back in Ulaanbaatar, Tom and Saraa ==moved in== to a small flat near the museum. Oyunaa ==came in== with a cake and didn't ==go out== for three hours.","Улаанбаатарт буцаж ирээд Том, Сараа хоёр музейн ойролцоох жижигхэн байранд нүүж орлоо. Оюунаа бялуутай орж ирээд гурван цаг гарсангүй."],
+["Tom's family ==checked out of== their hotel. At the airport his sisters cried, and Richard ==held out== his hand to Grandfather.","Томын гэр бүл зочид буудлаасаа гарав. Нисэх буудал дээр эгч нар нь уйлж, Ричард өвөө рүү гараа сунгав."],
+["Grandfather ignored the hand and hugged him. “Next time, ==drop in== without warning,” he said. “That's how friends visit.”","Өвөө гарыг нь үл тоон тэврэв. «Дараагийн удаа урьдчилан хэлэлгүй орж ирээрэй. Найз нөхөд ингэж зочилдог юм» гэж тэр хэлэв."]],
+a:"**in** = дотогш, **out** = гадагш: *come in, go out, move in* (шинэ байранд орох), *check in/out (of)* (зочид буудалд бүртгүүлэх/гарах), *hold out* (сунгах), *drop in* (урьдчилан хэлэлгүй зочлох). Өвөөгийн «drop in» гэсэн урилга нь монгол айлын нээлттэй хаалганы соёлыг англи хэлцээр тайлбарласан."});
+S(139,{t:"Chapter 139. Working It Out",m:"139-р бүлэг. Шийдлээ олох",
+i:"out хэлцийн үйл үг: work out, find out, run out, turn out, point out.",
+p:[["Money ==ran out== quickly in the first month. Tom and Saraa sat down and ==worked out== a budget.","Эхний сард мөнгө хурдан дуусав. Том, Сараа хоёр суугаад төсөв гаргав."],
+["Tom ==found out== that the museum needed an English guide. It ==turned out== that Saraa had already ==pointed== him ==out== to the director.","Том музейд англи хөтөч хэрэгтэй байгааг олж мэдэв. Сараа түүнийг аль хэдийн захиралд санал болгосон байсан нь тодорхой болов."],
+["He ==worked out== at the gym, ==worked out== his schedule, and finally ==worked out== why Saraa was always one step ahead.","Тэр фитнест дасгал хийж, хуваариа гаргаж, эцэст нь Сараа яагаад үргэлж нэг алхам түрүүлж байдгийг ойлгов."]],
+a:"**out** олон утгатай: дуусах (*run out*), олж мэдэх (*find out*), тодорхой болох (*turn out*), зааж харуулах (*point out*). **work out** гурван утгатай: тооцоолох/шийдэх (*worked out a budget*), дасгал хийх (*worked out at the gym*), ойлгох (*worked out why…*). Сүүлийн өгүүлбэр нэг хэлцийг гурван утгаар тоглуулж, инээдтэй үр дүн гаргажээ."});
+S(140,{t:"Chapter 140. Turn It On",m:"140-р бүлэг. Асаа",
+i:"on / off хэлцийн үйл үг 1: turn on/off, put on, take off, try on.",
+p:[["On his first day as a guide, Tom ==put on== a suit. He ==took== it ==off== again and ==tried on== a deel instead.","Хөтөч болсон эхний өдрөө Том костюм өмсөв. Тэр дахин тайлаад оронд нь дээл өмсөж үзэв."],
+["In the music room he ==turned on== the lights and ==switched off== his phone. The tourists ==took off== their hats.","Хөгжмийн өрөөнд тэр гэрэл асааж, утсаа унтраав. Жуулчид малгайгаа тайлав."],
+["“This fiddle,” he said, “disappeared in 1979.” And he told the story from the beginning, as if he had lived it. He had.","«Энэ хуур 1979 онд алга болсон» гэж тэр хэлэв. Тэгээд түүхийг эхнээс нь өөрөө амссан юм шиг ярьж өгөв. Тэр үнэхээр амссан юм."]],
+a:"**turn on / off, switch on / off** = асаах/унтраах (*open the light* ✗). **put on** = өмсөх (үйлдэл), **take off** = тайлах, **try on** = өмсөж үзэх. Объект нь төлөөний үг бол дунд нь: *took it off* (took off it ✗). Төгсгөлийн «He had.» гэсэн хоёр үг бол 14-р бүлэгт үзсэн туслах үйл үгээр товчлох арга: had lived it."});
+S(141,{t:"Chapter 141. Getting On Well",m:"141-р бүлэг. Сайн харьцах",
+i:"on / off хэлцийн үйл үг 2: get on with, carry on, go off, hold on, put off, call off.",
+p:[["Tom ==got on well with== the tourists. When a group arrived late, he didn't ==call off== the tour; he ==carried on== into the evening.","Том жуулчидтай сайн харьцдаг болов. Нэг бүлэг хоцорч ирэхэд тэр аяллыг цуцалсангүй, оройг хүртэл үргэлжлүүлэв."],
+["Once, a fire alarm ==went off== in the middle of the story. “==Hold on==,” he said calmly. “The fiddle has survived worse.”","Нэг удаа түүхийн дунд галын дохио дуугарав. «Түр хүлээгээрэй. Энэ хуур үүнээс ч дор зүйлийг даван туулсан» гэж тэр тайвнаар хэлэв."],
+["Saraa never ==put off== anything. Tom ==put off== everything. Somehow, it worked.","Сараа юуг ч хойшлуулдаггүй. Том бүх юмаа хойшлуулдаг. Ямар нэгэн байдлаар энэ ажиллаж байлаа."]],
+a:"**get on (well) with** = сайн харьцах, **carry on** = үргэлжлүүлэх, **call off** = цуцлах, **go off** = (дохио, сэрүүлэг) дуугарах, **hold on** = түр хүлээх, **put off** = хойшлуулах. Сүүлийн гурван өгүүлбэр нэг хэлцийг эерэг, сөрөг хоёр дүрд хуваарилж, хоёр хүний зан чанарын ялгааг харуулжээ."});
+S(142,{t:"Chapter 142. Turning It Down",m:"142-р бүлэг. Татгалзах",
+i:"up / down хэлцийн үйл үг: turn down, cut down, slow down, write down, calm down.",
+p:[["In October a big company offered Tom a job in London. He ==turned== it ==down== in one sentence.","10-р сард нэгэн том компани Томд Лондонд ажлын санал тавив. Тэр нэг өгүүлбэрээр татгалзав."],
+["“==Calm down==,” he told his father on the phone. “I've ==cut down== on coffee, I've ==slowed down== at work, and I'm happy.”","«Тайвшир. Би кофегоо багасгаж, ажилдаа удаашруулж, аз жаргалтай байна» гэж тэр аавдаа утсаар хэлэв."],
+["That night he ==wrote down== the reasons in a notebook. There was only one line: “Because this is home.”","Тэр шөнө тэр шалтгаануудаа дэвтэртээ бичив. Ганцхан мөр байлаа: «Учир нь энэ бол гэр.»"]],
+a:"**down** ихэвчлэн багасах, буурах, тэмдэглэх утгатай: *cut down on* (багасгах), *slow down*, *calm down*, *write down* (бичиж авах). **turn down** = татгалзах (*turned it down*), мөн дуу намсгах. Томын дэвтэрт бичсэн ганц мөр нь урт тайлбараас илүү хүчтэй."});
+S(143,{t:"Chapter 143. Ended Up",m:"143-р бүлэг. Эцэст нь",
+i:"up хэлцийн үйл үг 1: end up, turn up, keep up, give up, take up, grow up.",
+p:[["Tom came to Mongolia for three months. He ==ended up== staying for a lifetime. He ==grew up== in Manchester, but he ==grew up== again here.","Том Монголд гурван сараар ирсэн. Эцэст нь насан туршдаа үлдлээ. Тэр Манчестерт өссөн ч энд дахин өсчээ."],
+["He ==took up== the morin khuur. Grandfather was a strict teacher; Tom couldn't ==keep up==, but he never ==gave up==.","Тэр морин хуур тоглож эхэлсэн. Өвөө хатуу багш байсан тул Том гүйцэж чаддаггүй ч хэзээ ч бууж өгсөнгүй."],
+["Every Sunday, Ganbold ==turned up== unannounced with a bag of sweets and an opinion about Tom's bowing.","Ням гараг бүр Ганболд урьдчилан хэлэлгүй нэг уут чихэр, Томын нум татах тухай өөрийн санаатай гарч ирдэг байлаа."]],
+a:"**end up + -ing** = санаандгүй байдлаар эцэст нь …болох, **grow up** = өсөж том болох (энд хоёр дахь удаа зүйрлэлээр: «сэтгэлээрээ дахин өсөх»), **take up** = (хобби) эхлэх, **keep up (with)** = гүйцэх, **give up** = бууж өгөх, **turn up** = гэнэт гарч ирэх. Ангийн төгсгөлд дүрүүд бүгд тогтвортой амьдралд хүрч байна."});
+S(144,{t:"Chapter 144. Pick Me Up",m:"144-р бүлэг. Намайг авчир",
+i:"up хэлцийн үйл үг 2: pick up, put up with, look up, bring up, set up.",
+p:[["In winter Tom ==picked up== Grandfather every Saturday and drove him to the museum. Grandfather ==put up with== the traffic for one reason: the fiddle.","Өвөл Том бямба гараг бүр өвөөг очиж аваад музей рүү хүргэдэг байв. Өвөө түгжрэлийг ганц л шалтгаанаар тэвчдэг: хуур."],
+["The museum ==set up== a small room for him. Children came to listen. Some ==looked up== the story online afterwards.","Музей түүнд жижигхэн өрөө тохижуулав. Хүүхдүүд сонсохоор ирдэг. Зарим нь дараа нь түүхийг интернетээс хайж олдог."],
+["One girl asked him how he ==brought up== such a clever granddaughter. “I didn't,” he said. “The music did.”","Нэг охин түүнээс ийм ухаалаг ачийг яаж өсгөснийг асуув. «Би өсгөөгүй. Хөгжим өсгөсөн» гэж тэр хэлэв."]],
+a:"**pick up** = (машинаар) очиж авах, **put up with** = тэвчих (гурван хэсэгтэй хэлц), **set up** = байгуулах, тохижуулах, **look up** = (мэдээлэл) хайж олох, **bring up** = хүүхэд өсгөх. Төлөөний үг объект бол дунд нь: *picked him up* (picked up him ✗)."});
+S(145,{t:"Chapter 145. Coming Back",m:"145-р бүлэг. Буцаж ирэх нь",
+i:"Сүүлчийн бүлэг. away / back хэлцийн үйл үг: give away, give back, pay back, get away with, look back.",
+p:[["The next Tsagaan Sar, the museum director made a decision. He couldn't ==give== the fiddle ==away==, but he could ==give== it ==back== for one day every year.","Дараагийн Цагаан сараар музейн захирал нэгэн шийдвэр гаргав. Тэр хуурыг бэлэглэж чадахгүй ч жил бүр нэг өдөр буцааж өгч болох байлаа."],
+["Ganbold tried to ==pay back== the money he had received in 1979. Grandfather refused. “You can't ==get away with== paying me,” he laughed. “You'll have to drink tea with me instead.”","Ганболд 1979 онд авсан мөнгөө буцааж төлөх гэж оролдов. Өвөө татгалзав. «Чи надад мөнгө төлөөд мултарч чадахгүй. Оронд нь надтай цай уух ёстой» гэж тэр инээв."],
+["So, in a white ger on the edge of the city, two old men ==look back== on forty years and play a song that ==went away== and ==came back==. Outside, the snow is falling. Inside, ==it is getting== warmer every day.","Тэгээд хотын захад орших цагаан гэрт хоёр өвгөн дөчин жилээ эргэн харж, алга болоод эргэж ирсэн нэгэн аяыг тоглодог. Гадаа цас орж байна. Дотор өдөр ирэх тусам улам дулаарч байна."]],
+a:"**give away** = бэлэглэх, үнэгүй өгөх ↔ **give back** = буцааж өгөх. **pay back** = буцааж төлөх. **get away with** = шийтгэлгүй мултрах. **look back (on)** = эргэн дурсах. **go away / come back** = явах / эргэж ирэх. Сүүлчийн өгүүлбэрийг 1-р бүлгийнхтэй харьцуулаарай: «the snow is falling… it's getting colder every day» → «it is getting warmer every day». Түүх present continuous-аар эхэлж, present continuous-аар төгсөв. Харин хүйтэн дулаан болжээ. Та ч 145 хичээлийн турш ийм замыг туулсан. Баяр хүргэе!"});

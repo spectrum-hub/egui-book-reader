@@ -1,1 +1,48 @@
-// story chapters
+S(121,{t:"Chapter 121. On a Monday in September",m:"121-р бүлэг. 9-р сарын нэгэн даваа гарагт",
+i:"Сүүлчийн анги: хурим ба хөдөө рүү аялал. Цагийн угтвар үг at / on / in.",
+p:[["The wedding was ==on a Monday in September==, ==at noon==. Grandfather said ==in the autumn== the sky is the bluest, and ==on Mondays== nobody is busy.","Хурим 9-р сарын нэгэн даваа гарагт, үд дунд болов. Өвөө намар тэнгэр хамгийн цэнхэр, даваа гарагт хэн ч завгүй байдаггүй гэдэг."],
+["Tom's family landed ==at six in the morning==. His sisters had been travelling since ==Saturday night==. They would leave ==in two weeks==.","Томын гэр бүл өглөөний зургаан цагт газардав. Эгч нар нь бямба гарагийн шөнөөс хойш аялсаар байжээ. Тэд хоёр долоо хоногийн дараа буцна."],
+["==In 1979== a fiddle had disappeared. ==On this day==, ==at this moment==, it was going to sing again.","1979 онд нэгэн хуур алга болжээ. Энэ өдөр, энэ мөчид тэр дахин дуулах гэж байлаа."]],
+a:"**at** + цаг (at noon, at six), **on** + өдөр, огноо (on a Monday, on this day), **in** + сар, жил, улирал, өдрийн хэсэг (in September, in 1979, in the autumn). **in + хугацаа** = одооноос …-ын дараа (in two weeks). Монголын «-д» дагавар англиар гурав хуваагдана. Сүүлийн өгүүлбэр 1979 ба «энэ мөч»-ийг нэг дор холбож, бүх түүхийн тойргийг хаахад ойртож байна."});
+S(122,{t:"Chapter 122. Just in Time",m:"122-р бүлэг. Яг амжиж",
+i:"on time (яг цагтаа) ба in time (амжиж); at the end ба in the end.",
+p:[["The ceremony started exactly ==on time==. Ganbold arrived ==just in time==, pushed in his wheelchair by Naran.","Ёслол яг цагтаа эхэлсэн. Ганболд Наранд тэргэнцэрээ түлхүүлэн яг амжиж ирэв."],
+["==At the end of== the ceremony, Grandfather picked up the fiddle. The museum had lent it for one day.","Ёслолын төгсгөлд өвөө хуураа авав. Музей түүнийг нэг өдөр зээлүүлсэн юм."],
+["Everyone had worried about so many things: visas, weather, Tom's Mongolian. ==In the end==, nothing went wrong.","Хүн бүр олон зүйлд санаа зовж байлаа: виз, цаг агаар, Томын монгол хэл. Эцэст нь юу ч буруу болсонгүй."]],
+a:"**on time** = товлосон цагтаа (хоцролгүй, эрт ч биш), **in time** = хангалттай эрт, амжиж (*just in time*). **at the end of + нэр үг** = ямар нэг зүйлийн төгсгөлд (цаг, байрлал), **in the end** = эцэст нь (олон бэрхшээлийн дараах үр дүн). *in the end of the ceremony* ✗."});
+S(123,{t:"Chapter 123. On the Wall, in the Ger",m:"123-р бүлэг. Хананд, гэрт",
+i:"Байрлалын угтвар үг: in (дотор), on (гадаргуу), at (цэг).",
+p:[["==In the ger== there were flowers everywhere. A hadag hung ==on the wall==, and ==on the table== there were plates of buuz.","Гэрт хаа сайгүй цэцэг байлаа. Хананд хадаг өлгөөтэй, ширээн дээр таваг таваг бууз байв."],
+["Richard stood ==at the door==, greeting guests. Temuulen sat ==at the table== eating sweets ==in the corner==.","Ричард үүдэнд зогсож зочдыг угтаж байв. Тэмүүлэн буланд ширээний ард суугаад чихэр идэж байлаа."],
+["Saraa wore her grandmother's bracelet ==on her wrist== and a flower ==in her hair==.","Сараа бугуйндаа эмээгийнхээ бугуйвчийг зүүж, үсэндээ цэцэг хатгажээ."]],
+a:"**in** = дотор, хүрээн дотор (in the ger, in the corner, in her hair). **on** = гадаргуу дээр (on the wall, on the table, on her wrist). **at** = тодорхой цэг, байрлал (at the door, at the table). Монголоор «дээр/дотор/-д» гэж ялгадаг ч англиар хэлбэрээс бус «гадаргуу уу, дотор уу, цэг үү?» гэж бодоорой."});
+S(124,{t:"Chapter 124. At Home, on the Bus",m:"124-р бүлэг. Гэртээ, автобусанд",
+i:"at home/work/a party; on the bus/train; in a car/taxi.",
+p:[["Half the café's customers came. Oyunaa said it was the first time she had ever closed the café to be ==at a party==.","Кафегийн үйлчлүүлэгчдийн тал нь ирэв. Оюунаа үдэшлэгт оролцохын тулд кафегаа хаасан нь энэ анх удаа гэв."],
+["Some guests came ==on the bus==, some ==in taxis==. Batsukh, the old musician, came ==on foot== all the way from the circus.","Зарим зочид автобусаар, зарим нь таксигаар ирэв. Хөгшин хөгжимчин Батсүх циркээс эхлээд явганаар ирэв."],
+["“I'm usually ==at home== by eight,” he said. “But tonight I'm ==at a wedding==.”","«Би ихэвчлэн наймд гэртээ байдаг. Гэхдээ өнөө орой хуриманд байна» гэж тэр хэлэв."]],
+a:"**at** + үйл явдал, байгууллага: at a party, at a wedding, at home, at work. Тээвэр: том тээвэр **on** (on the bus, on the train, on a plane), жижиг **in** (in a taxi, in a car), явганаар **on foot** (by foot ✗). Монгол «автобусаар» → *by bus* эсвэл *on the bus*, гэхдээ «автобусанд» байрлал бол үргэлж *on*."});
+S(125,{t:"Chapter 125. Arrived in Darkhan",m:"125-р бүлэг. Дарханд хүрэв",
+i:"arrive in (хот, улс) / arrive at (газар, барилга); хаягийн угтвар үг.",
+p:[["Tom's sisters ==arrived in Ulaanbaatar== on Sunday and ==at the ger== on Monday morning, completely lost.","Томын эгч нар Улаанбаатарт ням гарагт, гэрт даваа гарагийн өглөө бүрэн төөрсөөр хүрч ирэв."],
+["“We stayed ==at the Bayangol Hotel==,” said the eldest. “It's ==on Peace Avenue==, isn't it? ==At number 5==?” “Close enough,” said Tom.","«Бид Баянгол зочид буудалд байрласан. Энэ Энхтайваны өргөн чөлөөн дээр байдаг биз дээ? 5 тоот уу?» гэж хамгийн том эгч нь хэлэв. «Ойролцоогоор» гэж Том хэлэв."],
+["“Next week we're going to Darkhan,” said Naran. “Come with us. You'll ==arrive in== a real Mongolian town.”","«Ирэх долоо хоногт бид Дархан явна. Бидэнтэй хамт яваарай. Жинхэнэ монгол хотод хүрнэ» гэж Наран хэлэв."]],
+a:"**arrive in** + хот, улс (arrive in Ulaanbaatar), **arrive at** + барилга, газар (arrive at the ger, at the airport). *arrive to* ✗. Хаяг: гудамжинд **on** (on Peace Avenue, AmE-д ч BrE-д ч түгээмэл), дугаартай бол **at** (at number 5). Зочид буудалд байрлахад **at**."});
+S(126,{t:"Chapter 126. Into the Countryside",m:"126-р бүлэг. Хөдөө рүү",
+i:"to (чиглэл), into (дотогш хөдөлгөөн), go home (to үгүй), been to.",
+p:[["A week later they all ==went to the countryside==. Grandfather wanted to ==go back to== the river where it all began.","Долоо хоногийн дараа тэд бүгд хөдөө явав. Өвөө бүх юм эхэлсэн тэр гол руугаа буцаж очихыг хүссэн юм."],
+["Tom's sisters had never ==been to== Asia. They jumped ==into== the river, screamed, and jumped ==out of== it again.","Томын эгч нар Азид хэзээ ч очиж байгаагүй. Тэд гол руу үсрэн орж, хашгираад, дахин гарч ирэв."],
+["Ganbold and Grandfather got ==out of== the car slowly. They looked at the water for a long time. “We're ==home==,” said Ganbold.","Ганболд, өвөө хоёр машинаас аажуухан буув. Тэд усыг удаан харав. «Бид гэртээ ирлээ» гэж Ганболд хэлэв."]],
+a:"**go to / come to** + газар = чиглэл. **into** = гаднаас дотогш хөдөлгөөн (*jumped into the river*), эсрэг нь **out of**. **been to** = очиж үзсэн туршлага. **home** өмнө to тавихгүй: *go home*, *We're home*. Ганболдын «Бид гэртээ ирлээ» гэх үг газрын тухай биш, хоёр найзын дотоод амар тайвны тухай."});
+S(127,{t:"Chapter 127. In the Rain, on Purpose",m:"127-р бүлэг. Бороонд, зориуд",
+i:"in the rain/sun, on purpose / by accident, at the age of, on fire.",
+p:[["In the afternoon it rained. Tom's sisters danced ==in the rain== while Richard stood ==in the sun== on the other side of the valley.","Үдээс хойш бороо орлоо. Томын эгч нар бороонд бүжиглэж, Ричард хөндийн нөгөө талд наранд зогсож байв."],
+["Temuulen pushed Tom into a puddle. “==By accident==!” he shouted. Nobody believed him. It was clearly ==on purpose==.","Тэмүүлэн Томыг шалбааг руу түлхэв. «Санамсаргүй!» гэж тэр хашгирав. Хэн ч түүнд итгэсэнгүй. Энэ нь зориуд байсан нь илт байлаа."],
+["“I learned to ride here ==at the age of four==,” said Grandfather. “And I fell off ==on purpose== to impress a girl.”","«Би энд дөрвөн настайдаа морь унаж сурсан. Бас нэг охинд гайхуулах гэж зориуд унасан» гэж өвөө хэлэв."]],
+a:"Тогтмол хэллэгүүд: **in the rain / in the sun / in the dark**, **on purpose** (зориуд) ↔ **by accident / by chance** (санамсаргүй), **at the age of + тоо**. *under the rain* ✗ (монгол «бороон дор»-оос шууд орчуулсан алдаа). Өвөөгийн «зориуд унасан» дурсамж нь түүнд шинэ, хөгжилтэй талыг нэмж байна."});
+S(128,{t:"Chapter 128. By the River",m:"128-р бүлэг. Голын эрэгт",
+i:"by: тээвэр (by car), арга (by + -ing), passive үйлдэгч, хажууд (by the river).",
+p:[["They had come ==by car==, but Grandfather wanted to go back ==by horse==. “Some roads are only understood ==by riding== them,” he said.","Тэд машинаар ирсэн ч өвөө мориор буцахыг хүссэн. «Зарим замыг морь унаж байж л ойлгодог юм» гэж тэр хэлэв."],
+["They sat ==by the river== in the evening. The fire had been lit ==by Ganbold==, the tea made ==by Naran==.","Орой тэд голын эрэгт суув. Галыг Ганболд асааж, цайг Наран чанажээ."],
+["“We met here ==by chance==,” said Ganbold. “No,” said Grandfather. “We met here ==by luck==.”","«Бид энд санамсаргүй уулзсан» гэж Ганболд хэлэв. «Үгүй. Бид энд азаар уулзсан» гэж өвөө хэлэв."]],
+a:"**by** олон үүрэгтэй: тээвэр **by car / by horse** (the үгүй), арга **by + -ing** (*by riding them*), passive-ийн үйлдэгч (*lit by Ganbold*), байрлал **by the river** (хажууд), хэлц **by chance / by luck**. Хоёр найзын сүүлийн яриа нь «санамсаргүй» ба «аз» хоёрын нарийн ялгааг гаргажээ."});

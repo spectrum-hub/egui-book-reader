@@ -1,1 +1,48 @@
-// story chapters
+S(129,{t:"Chapter 129. The Reason for Everything",m:"129-р бүлэг. Бүх юмны шалтгаан",
+i:"Нэр үг + угтвар үг: reason for, cause of, answer to, rise in, relationship with.",
+p:[["Late that night Tom asked Ganbold: “What was ==the reason for== your silence? Was it only shame?”","Тэр шөнө оройтож Том Ганболдоос асуув: «Таны чимээгүй байдлын шалтгаан юу байсан бэ? Зөвхөн ичгүүр үү?»"],
+["“Shame was ==the cause of== it,” said Ganbold. “Fear kept it alive. There's no ==answer to== that kind of question, son.”","«Ичгүүр түүний шалтгаан байсан. Айдас түүнийг амьд байлгасан. Ийм асуултад хариу гэж үгүй, хүү минь» гэж Ганболд хэлэв."],
+["“But my ==relationship with== Dorj never really ended. There was just a long ==break in== the music.”","«Гэхдээ Доржтой харилцаа маань хэзээ ч бүрэн тасраагүй. Зүгээр л хөгжимд урт завсарлага байсан юм.»"]],
+a:"Зарим нэр үг тодорхой угтвар үгтэй хослол үүсгэнэ: **reason for** (of ✗), **cause of**, **answer to** (of ✗), **relationship with**, **a break in**, **a rise/fall in**. Цээжлэх хамгийн сайн арга: бүтэн хэллэгээр нь, жишээ өгүүлбэртэй нь сурах. Ганболдын «хөгжимд урт завсарлага» гэсэн зүйрлэл нь бүх түүхийг нэг өгүүлбэрт багтаажээ."});
+S(130,{t:"Chapter 130. Angry With, Sorry For",m:"130-р бүлэг. Уурлах, харамсах",
+i:"Тэмдэг нэр + угтвар үг: angry with (хүн) / about (юм), sorry for/about, nice to, surprised at/by.",
+p:[["“Were you ever ==angry with== me?” Ganbold asked. “==Angry about== the fiddle, yes,” said Grandfather. “==With== you? Only for a winter.”","«Чи хэзээ нэгэн цагт надад уурлаж байсан уу?» гэж Ганболд асуув. «Хуурын талаар уурласан, тийм. Чамд уу? Ганцхан өвөл» гэж өвөө хэлэв."],
+["“I was ==sorry for== your mother,” he added. “And I ==felt sorry for== you. I just didn't know how to say it.”","«Би ээжийн чинь төлөө харамсаж байсан. Чамайг ч өрөвдөж байсан. Зүгээр л яаж хэлэхээ мэдээгүй» гэж тэр нэмэв."],
+["“You were always ==nice to== me,” said Ganbold. “That's why I was so ==ashamed of== myself.”","«Чи үргэлж надад эелдэг ханддаг байсан. Тийм ч учраас би өөрөөсөө их ичсэн юм» гэж Ганболд хэлэв."]],
+a:"**angry / annoyed with + хүн**, **about + юм** (*angry on him* ✗). **sorry for/about + юм** = харамсах, **feel sorry for + хүн** = өрөвдөх. **nice / kind to + хүн**. **ashamed of**. Монгол хэлний «-д уурлах, -аас ичих» дагаврууд англиар тус бүр өөр угтвар үг болдог тул хослолоор нь цээжлээрэй."});
+S(131,{t:"Chapter 131. Proud Of",m:"131-р бүлэг. Бахархал",
+i:"Тэмдэг нэр + угтвар үг 2: proud of, afraid of, fond of, married to, good at, interested in, full of.",
+p:[["Richard sat with Grandfather. “I'm very ==proud of== my son,” he said. “I used to be ==afraid of== him never settling down.”","Ричард өвөөтэй хамт суув. «Би хүүгээрээ маш их бахархаж байна. Тэр хэзээ ч тогтож суухгүй вий гэж айдаг байсан» гэж тэр хэлэв."],
+["“Now he's ==married to== a woman who is ==good at== everything, and he's ==interested in== things I've never heard of.”","«Одоо тэр бүх юманд сайн эмэгтэйтэй гэрлэж, миний сонсож ч байгаагүй зүйлсийг сонирхдог болжээ.»"],
+["Grandfather nodded. “My granddaughter is ==fond of== your son. And this valley is ==full of== good luck.”","Өвөө толгой дохив. «Ач маань хүүд чинь хайртай. Бас энэ хөндий аз жаргалаар дүүрэн.»"]],
+a:"**proud of, afraid of, fond of, full of, ashamed of, tired of** (of бүлэг). **married to** (with ✗), **good at** (in ✗), **interested in**. Хоёр аавын яриа дүрмийн жишээ төдий биш: хоёр соёлын хүмүүс нэг ижил сэтгэлээр холбогдож байна."});
+S(132,{t:"Chapter 132. Listen To, Look At",m:"132-р бүлэг. Сонсох, харах",
+i:"Үйл үг + to / at: listen to, explain to, happen to, look at, shout at; шууд объекттой үйл үг: call, answer, discuss.",
+p:[["“==Listen to== this,” said Saraa, and Grandfather began to play by the fire. Everyone ==looked at== him.","«Үүнийг сонсоорой» гэж Сараа хэлэхэд өвөө галын дэргэд тоглож эхлэв. Бүгд түүн рүү харав."],
+["Afterwards Tom tried to ==explain== the song ==to== his sisters. “What ==happened to== the fiddle?” asked one. He ==answered== her question for an hour.","Дараа нь Том дууг эгч нартаа тайлбарлах гэж оролдов. «Хуурт юу болсон бэ?» гэж нэг нь асуув. Тэр түүний асуултанд нэг цаг хариулав."],
+["Temuulen ==shouted at== the dogs, the dogs ==barked at== the moon, and Ganbold ==smiled at== everyone.","Тэмүүлэн нохойнууд руу хашгирч, нохойнууд сар руу хуцаж, Ганболд бүгд рүү инээмсэглэж байв."]],
+a:"**listen to** (listen this ✗), **explain + юм + to + хүн** (*explain me* ✗), **happen to**, **look at, shout at, smile at, bark at** (at = чиглэсэн). Харин **answer, call, discuss, phone** шууд объекттой: *answered her question* (answered to ✗). Бүлгийн сүүлийн өгүүлбэр гинжин хэлхээ мэт: at угтвар үгээр хүн, амьтан, сар бүгд холбогдлоо."});
+S(133,{t:"Chapter 133. Looking For, Waiting For",m:"133-р бүлэг. Хайх, хүлээх",
+i:"Үйл үг + for/about/of/after: look for, wait for, care about, look after, remind of, leave for.",
+p:[["In the morning Grandfather was ==looking for== his hat. Temuulen was ==waiting for== breakfast. Ganbold was ==looking after== the fire.","Өглөө нь өвөө малгайгаа хайж, Тэмүүлэн өглөөний цай хүлээж, Ганболд гал харж байв."],
+["“This place ==reminds me of== my childhood,” said Richard. “We ==left for== Wales every summer.” He didn't ==care about== the cold any more.","«Энэ газар надад бага насыг минь санагдуулж байна. Бид зун бүр Уэльс рүү явдаг байсан» гэж Ричард хэлэв. Тэр хүйтнийг тоохоо больжээ."],
+["“We ==leave for== the city tomorrow,” said Naran. “But we'll ==think about== this valley every day.”","«Бид маргааш хот руу явна. Гэхдээ энэ хөндийн тухай өдөр бүр бодох болно» гэж Наран хэлэв."]],
+a:"**look for** = хайх, **look after** = асрах, **look at** = харах (нэг үйл үг, гурван утга!). **wait for** (wait the bus ✗). **remind + хүн + of** = төстэй байдлаар санагдуулах. **leave + газар** = тэндээс гарах, **leave for + газар** = тийшээ явах. **care about** = тоох, анхаарах; **care for** = асрах."});
+S(134,{t:"Chapter 134. Thinking Of",m:"134-р бүлэг. Бодох",
+i:"think of / about, hear of / about / from, dream of / about.",
+p:[["“What are you ==thinking about==?” Saraa asked Tom by the river. “I'm ==thinking of== a name,” he said. “For a horse.”","«Юу бодож байна?» гэж Сараа голын эрэгт Томоос асуув. «Нэр бодож байна. Нэг морьд» гэж тэр хэлэв."],
+["“A horse?” “Grandfather has ==heard of== a mare for sale. I ==dream of== riding here every summer.”","«Морь уу?» «Өвөө нэг гүү зарагдах гэж байгааг сонссон. Би энд зун бүр морь унахыг мөрөөддөг.»"],
+["“Have you ==heard from== your sisters?” “They ==think about== nothing else. Can you ==think of== a name?” “Хуур,” she said.","«Эгч нараасаа сураг сонссон уу?» «Тэд өөр юм бодохгүй байна. Чи нэр санаанд оруулж чадах уу?» «Хуур» гэж тэр хэлэв."]],
+a:"**think about** = эргэцүүлэх, **think of** = санаа гаргах, бодож олох (*think of a name*), мөн төлөвлөх (*thinking of buying*). **hear of** = …байдгийг мэдэх, **hear about** = мэдээ сонсох, **hear from** = …-аас сураг авах (захидал, утас). **dream of** = мөрөөдөх. Сараагийн «Хуур» гэсэн нэр нь бүх түүхийн хамгийн жижиг, хамгийн хүчтэй цэг."});
+S(135,{t:"Chapter 135. Depends On",m:"135-р бүлэг. Шалтгаална",
+i:"Үйл үг + of/for/from/on: depend on, rely on, apologise for, suffer from, blame for/on, consist of.",
+p:[["“Will Ganbold come back next summer?” asked Temuulen. “It ==depends on== his health,” said Naran. “He ==suffers from== a weak heart.”","«Ганболд өвөө ирэх зун дахин ирэх үү?» гэж Тэмүүлэн асуув. «Эрүүл мэндээс нь шалтгаална. Тэр зүрх султай» гэж Наран хэлэв."],
+["Ganbold heard. “Don't ==blame== my heart ==for== everything,” he said. “And I ==apologise for== nothing. I'm coming.”","Ганболд сонсов. «Бүх юманд зүрхийг минь бүү буруутга. Би юуны ч төлөө уучлалт гуйхгүй. Би ирнэ» гэж тэр хэлэв."],
+["Life, he said, ==consists of== a few good friends and a lot of tea. You can ==rely on== both.","Амьдрал цөөн хэдэн сайн найз, их цайнаас бүрддэг гэж тэр хэлэв. Хоёуланд нь найдаж болно."]],
+a:"**depend on / rely on** (of ✗), **suffer from**, **apologise for**, **blame + хүн + for + юм** (= blame + юм + on + хүн), **consist of**. Ганболд өвчин, айдсаас ангижирч байгааг дүрмийн жишээн дээр харж болно: тэр одоо юуны ч төлөө уучлалт гуйхгүй, учир нь аль хэдийн уучлагдсан."});
+S(136,{t:"Chapter 136. Believe In",m:"136-р бүлэг. Итгэх",
+i:"Үйл үг + in/into/with/to/on: believe in, translate into, share with, happen to, concentrate on.",
+p:[["“Do you ==believe in== fate?” Richard asked Grandfather. Saraa ==translated== the question ==into== Mongolian.","«Та хувь тавиланд итгэдэг үү?» гэж Ричард өвөөгөөс асуув. Сараа асуултыг монгол руу орчуулав."],
+["“I ==believe in== tea,” said Grandfather. “And in friends who ==share== their fire ==with== strangers.”","«Би цайнд итгэдэг. Бас галаа танихгүй хүмүүстэй хуваалцдаг найз нөхдөд итгэдэг» гэж өвөө хэлэв."],
+["Richard ==concentrated on== the answer for a long time. Then he laughed. “That ==applies to== the English too.”","Ричард хариултыг удаан бодлогошров. Тэгээд инээв. «Энэ англичуудад ч хамаатай.»"]],
+a:"**believe in** = оршихуйд, үнэ цэнэд итгэх (*believe in fate*), **believe + хүн** = үгэнд нь итгэх. **translate + юм + into + хэл** (to ч ярианд). **share + юм + with + хүн**. **concentrate on, apply to**. Өвөөгийн хариу ухаалаг: тэр хувь тавилан гэх хийсвэр ойлголтыг цай, гал гэсэн бодит зүйлээр солижээ."});
