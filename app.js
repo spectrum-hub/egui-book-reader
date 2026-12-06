@@ -99,11 +99,13 @@ function lesson(n){
   const x=XU[n]||{},si=secIdx(n),s=SECS[si],col=s[2],i=U.indexOf(u),pv=U[i-1],nx=U[i+1];
   st.last=n;save();
   document.documentElement.style.setProperty("--c",col);
+  const sy=(window.SU||{})[n];
   const qs=u.q.concat(x.q||[]).map(parseQ);
   const mins=Math.max(8,Math.round((u.b.length+(x.d||"").length)/260+qs.length*0.7));
   let h='<div class="col"><header class="lh" data-n="'+n+'"><div class="crumb"><a href="#home">Нүүр</a> · '+esc(s[1])+" · "+n+'-р хичээл</div><h1>'+esc(u.t)+'</h1><p class="mn">'+esc(u.m)+'</p><div class="tags"><span>≈ '+mins+" мин</span><span>"+qs.length+" дасгал</span>"+(st.done[n]?"<span>✓ Дууссан</span>":"")+"</div></header>";
   if(x.g)h+='<div class="goals"><h4>Энэ хичээлээр та</h4><ul>'+x.g.map(g=>"<li>"+inl(g)+"</li>").join("")+"</ul></div>";
-  h+='<nav class="steps"><a href="#" data-to="learn">Тайлбар</a>'+(x.x?'<a href="#" data-to="mist">Түгээмэл алдаа</a>':"")+'<a href="#" data-to="prac">Дасгал</a><a href="#" id="bkall">Бүгдийг задлах</a><a href="#" id="trt">Орчуулгыг нуух</a></nav><div id="learn"></div>';
+  h+='<nav class="steps">'+(sy?'<a href="#" data-to="story">Өгүүллэг</a>':'')+'<a href="#" data-to="learn">Тайлбар</a>'+(x.x?'<a href="#" data-to="mist">Түгээмэл алдаа</a>':"")+'<a href="#" data-to="prac">Дасгал</a><a href="#" id="bkall">Бүгдийг задлах</a><a href="#" id="trt">Орчуулгыг нуух</a></nav><div id="learn"></div>';
+  if(sy)h+='<article class="story" id="story"><div class="sk">Өгүүллэг · Улаанбаатарын өвөл</div><h2>'+esc(sy.t)+'</h2><p class="smn">'+esc(sy.m)+'</p>'+(sy.i?'<p class="si">'+inl(sy.i)+'</p>':'')+sy.p.map(q=>'<div class="sp"><p class="se">'+inl(q[0])+'</p>'+(q[1]?'<p class="sm">'+inl(q[1])+'</p>':'')+'<button class="sl" type="button" data-say="'+esc(q[0].replace(/==/g,""))+'">🔊 Сонсох</button></div>').join("")+(sy.a?'<div class="sa"><h4>Өгүүллэгийн цаана: дүрэм хэрхэн ажиллаж байна вэ?</h4><p>'+inl(sy.a)+'</p></div>':'')+'</article>';
   let k=0;
   if(x.tb){k=1;h+='<section class="card"><h3><em>1</em>Хэлбэрийн хүснэгт</h3><div class="tw"><table><thead><tr>'+x.tb[0].map(c=>"<th>"+inl(c)+"</th>").join("")+"</tr></thead><tbody>"+x.tb.slice(1).map(r=>"<tr>"+r.map(c=>"<td>"+inl(c)+"</td>").join("")+"</tr>").join("")+"</tbody></table></div></section>"}
   const a=cards(u.b,k);h+=a.html;
