@@ -105,6 +105,16 @@ mark{background:color-mix(in srgb,var(--c) 16%,transparent);color:inherit;paddin
 .eg .tr{color:var(--soft);font-size:15.5px}
 .hidetr .eg .tr{filter:blur(5px);cursor:pointer}
 .hidetr .eg .tr:hover{filter:none}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-bottom:30px}
+.book{display:flex;gap:16px;background:#fbf7ef;border:1px solid #eadfca;border-radius:18px;padding:16px;text-decoration:none;color:inherit;transition:transform .15s}
+.book:hover{transform:translateY(-2px)}
+.book .cov{flex:0 0 92px;height:132px;border-radius:6px 12px 12px 6px;background:var(--bc);color:#fff;padding:12px 10px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 6px 0 0 rgba(0,0,0,.18),0 4px 10px rgba(0,0,0,.15)}
+.book .cov b{font:600 14px/1.2 Lora,Georgia,serif}.book .cov span{font-size:11px;opacity:.85}
+.book h3{font:600 18px Lora,Georgia,serif;margin:2px 0 6px}.book p{font-size:14px;line-height:1.55;color:#5b4f3c;margin:0 0 8px}.book small{font-weight:800;color:var(--bc);font-size:12px}
+.toc{display:grid;gap:8px;margin:18px 0 40px}
+.toc a{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line,#e6e8f0);border-radius:14px;padding:12px 16px;text-decoration:none;color:inherit}
+.toc em{font:600 20px Lora,Georgia,serif;color:var(--c);font-style:normal;min-width:28px}
+.toc b{display:block;font:600 16px Lora,Georgia,serif}.toc small{color:#7a6a52}
 .story{background:#fbf7ef;border:1px solid #eadfca;border-radius:20px;padding:30px 34px;margin:18px 0;box-shadow:0 2px 0 #efe5d2}
 .story .sk{font:800 12px Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
 .story h2{font:600 26px/1.25 Lora,Georgia,serif;margin:6px 0 2px;color:#2b2418}
@@ -256,6 +266,9 @@ aside{position:fixed;top:64px;bottom:0;left:0;width:min(330px,88vw);z-index:5;tr
 <script src="data/s6.js"></script>
 <script src="data/s7.js"></script>
 <script src="data/s8.js"></script>
+<script>window.BOOKS={};function N(id,o){window.BOOKS[id]=o}</script>
+<script src="data/n-om.js"></script>
+<script src="data/n-cp.js"></script>
 
 <script src="app.js"></script>
 </body>

@@ -23,3 +23,14 @@
 - Үг эрэмбэлэх: `"~word / word / word|зөв өгүүлбэр"`
 - Алдаа засах: `"!Буруу өгүүлбэр|Зөв өгүүлбэр"`
 - Тайлбар нэмэх: төгсгөлд нь ` ## тайлбар`
+
+## Story chapters (data/s1..s8.js)
+
+`S(n,{t,m,i,p:[[en,mn],...],a})` — one chapter of the serial story per unit `n`.
+`t` English title, `m` Mongolian title, `i` short intro, `p` paragraphs (English with `==grammar==` highlights, Mongolian translation), `a` afterword note.
+
+## Books (data/n-*.js)
+
+`N(id,{t,m,a,c,lv,d,intro:[...],ch:[{t,m,i,p:[[en,mn]],bk:[B-rows],v:[[word,mn]],a}]})`.
+Routes: `#b-<id>` table of contents, `#b-<id>-<k>` chapter k. `bk` rows use the same 5-field breakdown format as `B`.
+The Old Man and the Sea is still under copyright: keep it an original retelling, never the book's text.

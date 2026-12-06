@@ -77,6 +77,7 @@ function side(filter){
     h+='<details style="--sc:'+s[2]+'"'+(open?" open":"")+'><summary><span class="dot"></span>'+esc(s[1])+"<small>"+d+"/"+secUnits(i).length+"</small></summary>"+
     us.map(u=>'<a href="#u'+u.n+'" class="'+(u.n===cur?"on":"")+'"><b>'+u.n+"</b><span>"+esc(u.t)+'</span><span class="ck'+(st.done[u.n]?" d":"")+'"></span></a>').join("")+"</details>";
   });
+  const bids=Object.keys(window.BOOKS||{});if(bids.length&&!f)h='<details class="bks"'+(/^#b-/.test(location.hash)?" open":"")+' style="--sc:#8a5a2b"><summary><span class="dot"></span>Уншлага (роман)<small>'+bids.length+'</small></summary>'+bids.map(id=>'<a href="#b-'+id+'"><b>📖</b><span>'+esc(BOOKS[id].m)+'</span></a>').join("")+"</details>"+h;
   $("side").innerHTML=h||'<p class="empty">Олдсонгүй.</p>';
   $("pc").textContent=nDone();
 }
@@ -91,7 +92,7 @@ function home(){
   '<h2 class="h2">Бүлгүүд</h2><div class="grid">';
   SECS.forEach((s,i)=>{const us=secUnits(i),dn=us.filter(u=>st.done[u.n]).length;
     h+='<div class="tile" style="--sc:'+s[2]+'"><a href="#u'+us[0].n+'" style="text-decoration:none"><h3>'+esc(s[1])+'</h3></a><div class="meta">'+us[0].n+"–"+us[us.length-1].n+" · "+dn+"/"+us.length+' дууссан</div><div class="bar"><i style="width:'+(dn/us.length*100)+'%"></i></div><div class="chips">'+us.map(u=>'<a href="#u'+u.n+'" title="'+esc(u.t)+'" class="'+(st.done[u.n]?"d":"")+'">'+u.n+"</a>").join("")+"</div></div>"});
-  h+="</div></div>";
+  h+="</div>"+bookTiles()+"</div>";
   $("main").innerHTML=h;document.documentElement.style.setProperty("--c","#5b5bd6");
 }
 function lesson(n){
@@ -150,7 +151,35 @@ function lesson(n){
   $("main").onkeydown=e=>{if(e.key==="Enter"&&e.target.tagName==="INPUT")check(+e.target.id.slice(2))};
   side($("q").value);
 }
-function route(){const n=curN();if(n)lesson(n);else{home();side($("q").value)}document.body.classList.remove("open");$("app").classList.remove("open")}
+const BKS=window.BOOKS||{};
+function bookTiles(){const ids=Object.keys(BKS);if(!ids.length)return"";
+  return '<h2 class="h2">Уншлага: англи хэлээр роман унших</h2><div class="books">'+ids.map(id=>{const b=BKS[id];return '<a class="book" href="#b-'+id+'" style="--bc:'+b.c+'"><div class="cov"><b>'+esc(b.t)+'</b><span>'+esc(b.a)+'</span></div><div class="bi"><h3>'+esc(b.m)+'</h3><p>'+esc(b.d)+'</p><small>'+b.ch.length+' бүлэг · '+esc(b.lv)+'</small></div></a>'}).join("")+"</div>"}
+function egBlock(r){return '<div class="egw has"><div class="eg">'+(canSay?'<button class="say" type="button" aria-label="Сонсох" data-say="'+esc(r[0])+'">'+SAY+"</button>":"")+'<div><div class="en">'+inl(r[0])+'</div></div><button class="bk" type="button" aria-expanded="false">Задлах</button></div>'+bdHtml(r)+"</div>"}
+function book(id,k){
+  const b=BKS[id];if(!b)return home();
+  document.documentElement.style.setProperty("--c",b.c);
+  let h='<div class="col">';
+  if(k===undefined){
+    h+='<header class="lh"><div class="crumb"><a href="#home">Нүүр</a> · Уншлага</div><h1>'+esc(b.t)+'</h1><p class="mn">'+esc(b.m)+" · "+esc(b.a)+'</p><div class="tags"><span>'+b.ch.length+" бүлэг</span><span>"+esc(b.lv)+"</span></div></header>";
+    h+='<article class="story"><div class="sk">Номын тухай</div><p class="sa" style="border:0;margin:0;padding:0"></p>'+b.intro.map(x=>'<p class="sm" style="font-style:normal;color:#3d3426;font-size:16.5px">'+inl(x)+"</p>").join("")+'</article><div class="toc">'+b.ch.map((c,i)=>'<a href="#b-'+id+"-"+(i+1)+'"><em>'+(i+1)+"</em><span><b>"+esc(c.t)+"</b><small>"+esc(c.m)+"</small></span></a>").join("")+"</div></div>";
+  }else{
+    const c=b.ch[k-1];if(!c)return book(id);
+    h+='<header class="lh"><div class="crumb"><a href="#home">Нүүр</a> · <a href="#b-'+id+'">'+esc(b.t)+"</a> · "+k+'-р бүлэг</div><h1>'+esc(c.t)+'</h1><p class="mn">'+esc(c.m)+'</p></header>';
+    h+='<nav class="steps"><a href="#" data-to="story">Уншлага</a>'+(c.bk?'<a href="#" data-to="bkx">Өгүүлбэрийн задаргаа</a>':"")+(c.v?'<a href="#" data-to="voc">Шинэ үг</a>':"")+'<a href="#" id="trt">Орчуулгыг нуух</a></nav>';
+    h+='<article class="story" id="story"><div class="sk">'+esc(b.t)+" · "+k+'</div><h2>'+esc(c.t)+'</h2><p class="smn">'+esc(c.m)+"</p>"+(c.i?'<p class="si">'+inl(c.i)+"</p>":"")+c.p.map(q=>'<div class="sp"><p class="se">'+inl(q[0])+"</p>"+(q[1]?'<p class="sm">'+inl(q[1])+"</p>":"")+(canSay?'<button class="sl" type="button" data-say="'+esc(q[0].replace(/==/g,""))+'">🔊 Сонсох</button>':"")+"</div>").join("")+(c.a?'<div class="sa"><h4>Бүлгийн цаана</h4><p>'+inl(c.a)+"</p></div>":"")+"</article>";
+    if(c.bk)h+='<section class="card" id="bkx"><h3><em>✎</em>Гол өгүүлбэрүүдийг задлах</h3>'+c.bk.map(egBlock).join("")+"</section>";
+    if(c.v)h+='<section class="card" id="voc"><h3><em>Аа</em>Шинэ үг, хэллэг</h3><div class="tw"><table><thead><tr><th>Англи</th><th>Монгол</th></tr></thead><tbody>'+c.v.map(w=>"<tr><td><b>"+inl(w[0])+"</b></td><td>"+inl(w[1])+"</td></tr>").join("")+"</tbody></table></div></section>";
+    const pv=b.ch[k-2],nx=b.ch[k];
+    h+='<nav class="pn">'+(pv?'<a href="#b-'+id+"-"+(k-1)+'"><span>← Өмнөх</span>'+esc(pv.t)+"</a>":'<a href="#b-'+id+'"><span>← Агуулга</span>'+esc(b.t)+"</a>")+(nx?'<a class="r" href="#b-'+id+"-"+(k+1)+'"><span>Дараах →</span>'+esc(nx.t)+"</a>":"")+"</nav></div>";
+  }
+  $("main").innerHTML=h;$("main").scrollTop=0;
+  $("main").onclick=e=>{const t=e.target.closest("button,a");if(!t)return;
+    if(t.dataset.say){try{speechSynthesis.cancel();const m=new SpeechSynthesisUtterance(t.dataset.say);m.lang="en-US";m.rate=.9;speechSynthesis.speak(m)}catch(er){}return}
+    if(t.dataset.to){e.preventDefault();const el=$(t.dataset.to);if(el)el.scrollIntoView({behavior:"smooth"});return}
+    if(t.classList.contains("bk")){const w=t.closest(".egw"),on=w.classList.toggle("open");t.textContent=on?"Хураах":"Задлах";return}
+    if(t.id==="trt"){e.preventDefault();const on=$("main").classList.toggle("hidetr");t.textContent=on?"Орчуулгыг харуулах":"Орчуулгыг нуух";return}};
+}
+function route(){const bm=/^#b-([a-z]+)(?:-(\d+))?$/.exec(location.hash);if(bm){book(bm[1],bm[2]?+bm[2]:undefined);side($("q").value)}else{const n=curN();if(n)lesson(n);else{home();side($("q").value)}}document.body.classList.remove("open");$("app").classList.remove("open")}
 side();route();
 window.addEventListener("hashchange",route);
 $("q").addEventListener("input",e=>{side(e.target.value);if(window.innerWidth<=900&&e.target.value)$("app").classList.add("open")});
