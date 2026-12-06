@@ -34,3 +34,8 @@
 `N(id,{t,m,a,c,lv,d,intro:[...],ch:[{t,m,i,p:[[en,mn]],bk:[B-rows],v:[[word,mn]],a}]})`.
 Routes: `#b-<id>` table of contents, `#b-<id>-<k>` chapter k. `bk` rows use the same 5-field breakdown format as `B`.
 The Old Man and the Sea is still under copyright: keep it an original retelling, never the book's text.
+
+## Full text: Crime and Punishment (data/n-cpf.js + data/cpf/1..41.js)
+
+Public-domain Constance Garnett translation (source: Standard Ebooks). `n-cpf.js` holds per-chapter metadata (`pt` part, Mongolian summary `i`, two breakdowns `bk`, vocabulary `v`, note `a`, `src`).
+Chapter text files call `T("cpf",k,[paragraphs])` and are loaded on demand when the chapter opens.

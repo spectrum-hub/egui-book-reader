@@ -114,6 +114,7 @@ mark{background:color-mix(in srgb,var(--c) 16%,transparent);color:inherit;paddin
 .toc{display:grid;gap:8px;margin:18px 0 40px}
 .toc a{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line,#e6e8f0);border-radius:14px;padding:12px 16px;text-decoration:none;color:inherit}
 .toc em{font:600 20px Lora,Georgia,serif;color:var(--c);font-style:normal;min-width:28px}
+.toc .tpt{font:800 13px Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin:14px 0 2px}
 .toc b{display:block;font:600 16px Lora,Georgia,serif}.toc small{color:#7a6a52}
 .story{background:#fbf7ef;border:1px solid #eadfca;border-radius:20px;padding:30px 34px;margin:18px 0;box-shadow:0 2px 0 #efe5d2}
 .story .sk{font:800 12px Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
@@ -269,6 +270,8 @@ aside{position:fixed;top:64px;bottom:0;left:0;width:min(330px,88vw);z-index:5;tr
 <script>window.BOOKS={};function N(id,o){window.BOOKS[id]=o}</script>
 <script src="data/n-om.js"></script>
 <script src="data/n-cp.js"></script>
+<script src="data/n-cpf.js"></script>
+<script>window.T=function(id,k,a){var c=window.BOOKS[id].ch[k-1];if(c)c.p=a.map(function(x){return[x,""]})}</script>
 
 <script src="app.js"></script>
 </body>
