@@ -271,7 +271,7 @@ aside{position:fixed;top:64px;bottom:0;left:0;width:min(330px,88vw);z-index:5;tr
 <script src="data/n-om.js"></script>
 <script src="data/n-cp.js"></script>
 <script src="data/n-cpf.js"></script>
-<script>window.T=function(id,k,a){var c=window.BOOKS[id].ch[k-1];if(c)c.p=a.map(function(x){return[x,""]})}</script>
+<script>window.T=function(id,k,a){var c=window.BOOKS[id].ch[k-1];if(c)c.p=a.map(function(x){return[x,""]})};window.M=function(id,k,a){var c=window.BOOKS[id].ch[k-1];if(c&&c.p)a.forEach(function(x,i){if(c.p[i])c.p[i][1]=x})}</script>
 
 <script src="app.js"></script>
 </body>
